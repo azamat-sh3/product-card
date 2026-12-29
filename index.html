@@ -11,16 +11,6 @@
 <body>
     <h1 class="navigation">Выбери свой продукт</h1>
 
-    <div class="buttons">
-        <button id="btn-1" class="js-btn">Изменить цвет первой карточки</button>
-        <button id="btn-2" class="js-btn">Изменить цвет второй карточки</button>
-        <button id="btn-3" class="js-btn">Изменить цвет третей карточки</button>
-        <button id="btn-all" class="js-btn">Изменить цвет всех карточек</button>
-        <button id="open-google" class="js-btn">Открыть окно Google</button>
-        <button id="send-message" class="js-btn">Message</button>
-        <button id="btn-color" class="js-btn toggle-color-btn">Изменить цвет кнопки</button>
-    </div>
-
     <div class="section">
         <ul class="product-list">
 
@@ -141,6 +131,22 @@
 
         </ul>
     </div>
+
+    <ul id="products-list" class="catalog__grid"></ul>
+    <template id="product-card-template">
+        <li class="product-card">
+            <img class="product-card__image" src="" alt=""/>
+            <span class="product-card__category"></span>
+            <h2 class="product-card__title"></h2>
+            <p class="product-card__description"></p>
+            <span class="product-card__features">Состав: </span>
+            <ul class="product-card__features-list"></ul>
+            <div class="product-card__footer">
+                <b class="product-card__price-label">Цена</b>
+                <span class="product-card__price-value"></span>
+            </div>
+        </li>
+    </template>
 </body>
 <script src="js/script.js"></script>
 <script src="homework-9.js"></script>
